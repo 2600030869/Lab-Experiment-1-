@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="University Student Activity Management Portal">
+
+    <meta name="author" content="Kubra">
+
+    <title>Student Activity Management Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>University Activity Portal</h1>
+        <p>Explore Events, Discover Activities, Build Memories!</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav aria-label="Main Navigation">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#activities">Activities</a></li>
+            <li><a href="#register">Register</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Home Section -->
+        <section id="home">
+            <h2>Welcome Students!</h2>
+
+            <p>
+                Welcome to our University Student Activity Management Portal.
+                Here students can explore upcoming events, participate in
+                activities and register for their favourite programs.
+            </p>
+        </section>
+
+        <!-- Events Section -->
+        <section id="events">
+
+            <h2>Upcoming Events</h2>
+
+            <article class="event-card">
+                <h3>Technical Symposium</h3>
+                <p>Date: 15 December 2026</p>
+                <p>Explore technology and showcase your technical skills.</p>
+            </article>
+
+            <article class="event-card">
+                <h3>Cultural Fest</h3>
+                <p>Date: 20 December 2026</p>
+                <p>Enjoy music, dance, singing and cultural performances.</p>
+            </article>
+
+            <article class="event-card">
+                <h3>Sports Competition</h3>
+                <p>Date: 25 December 2026</p>
+                <p>Participate in exciting indoor and outdoor games.</p>
+            </article>
+
+        </section>
+
+        <!-- Activities Section -->
+        <section id="activities">
+
+            <h2>University Activities</h2>
+
+            <article class="activity-card">
+                <h3>Technical Activities</h3>
+                <p>Workshops, coding competitions and project exhibitions.</p>
+            </article>
+
+            <article class="activity-card">
+                <h3>Cultural Activities</h3>
+                <p>Dance, singing, drama and cultural celebrations.</p>
+            </article>
+
+            <article class="activity-card">
+                <h3>Sports Activities</h3>
+                <p>Cricket, football, volleyball and indoor games.</p>
+            </article>
+
+        </section>
+
+        <!-- Aside -->
+        <aside>
+            <h2>Important Information</h2>
+            <p>Registration is open for all upcoming university events.</p>
+            <p>Students must submit their registration details correctly.</p>
+        </aside>
+
+        <!-- Registration Form -->
+        <section id="register">
+
+            <h2>Student Registration Form</h2>
+
+            <form id="registrationForm">
+
+                <!-- Name -->
+                <label for="name">Full Name:</label>
+
+                <input type="text" id="name" name="name"
+                    placeholder="Enter your full name" required>
+
+                <!-- Email -->
+                <label for="email">Email Address:</label>
+
+                <input type="email" id="email" name="email"
+                    placeholder="Enter your email" required>
+
+                <!-- Roll Number -->
+                <label for="roll">Roll Number:</label>
+
+                <input type="text" id="roll" name="roll"
+                    placeholder="Enter your roll number" required>
+
+                <!-- Department -->
+                <label for="department">Department:</label>
+
+                <select id="department" name="department" required>
+
+                    <option value="">Select Department</option>
+                    <option value="CSE">Computer Science</option>
+                    <option value="ECE">Electronics</option>
+                    <option value="EEE">Electrical</option>
+                    <option value="MECH">Mechanical</option>
+                    <option value="CIVIL">Civil</option>
+
+                </select>
+
+                <!-- Gender -->
+                <fieldset>
+
+                    <legend>Gender:</legend>
+
+                    <label>
+                        <input type="radio" name="gender"
+                            value="Male" required>
+                        Male
+                    </label>
+
+                    <label>
+                        <input type="radio" name="gender"
+                            value="Female">
+                        Female
+                    </label>
+
+                    <label>
+                        <input type="radio" name="gender"
+                            value="Other">
+                        Other
+                    </label>
+
+                </fieldset>
+
+                <!-- Event Selection -->
+                <fieldset>
+
+                    <legend>Select Your Activities:</legend>
+
+                    <label>
+                        <input type="checkbox" name="activity"
+                            value="Technical">
+                        Technical Events
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="activity"
+                            value="Cultural">
+                        Cultural Events
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="activity"
+                            value="Sports">
+                        Sports Events
+                    </label>
+
+                </fieldset>
+
+                <!-- Message -->
+                <label for="message">Why do you want to participate?</label>
+
+                <textarea id="message" name="message"
+                    rows="5"
+                    placeholder="Enter your message"></textarea>
+
+                <!-- Submit -->
+                <button type="submit">Register Now</button>
+
+            </form>
+
+            <p id="successMessage" role="status" aria-live="polite"></p>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Email: university@example.com</p>
+
+        <p>&copy; 2026 University Activity Portal. All Rights Reserved.</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
